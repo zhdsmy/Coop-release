@@ -1,0 +1,40 @@
+{
+  "name": "Coop 🐤舍",
+  "identifier": "io.github.zhdsmy.coop.source",
+  "subtitle": "非官方 NodeSeek iPhone 客户端",
+  "description": "Coop 是非官方的 NodeSeek iPhone 客户端，特别为 iPhone Duo（折叠屏）适配；其他 iPhone 也能用，但没有严格测试。与 NodeSeek 官方无关。这里的 IPA 都没有签名，在 LCSign 等工具里用自己的证书签名后安装，需要 iOS 27。",
+  "iconURL": "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-icon.png?v=fc718a28",
+  "sourceicon": "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-icon.png?v=fc718a28",
+  "tintColor": "#E88B2E",
+  "sourceURL": "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-source.json",
+  "website": "https://github.com/zhdsmy/Coop-release",
+  "apps": [
+    {
+      "name": "Coop",
+      "bundleIdentifier": "io.github.zhdsmy.coop",
+      "developerName": "zhdsmy",
+      "subtitle": "非官方 NodeSeek iPhone 客户端",
+      "localizedDescription": "非官方 NodeSeek iPhone 客户端，特别为 iPhone Duo 适配；其他 iPhone 也能用，但没有严格测试。与 NodeSeek 官方无关。",
+      "iconURL": "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-icon.png?v=fc718a28",
+      "tintColor": "#E88B2E",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-11T12:33:04Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.0.0/Coop-1.0.0-unsigned.ipa",
+          "size": 14656921,
+          "minOSVersion": "27.0",
+          "localizedDescription": "Coop 的第一个公开版本。现在是 alpha：主要功能都能用，但还在测试，可能会遇到问题。以后每个版本只写这一版改了什么。\n\n- 特别为 iPhone Duo 适配：内屏左边列表、右边帖子，合上后在外屏接着看；半开横着拿是书本，竖着立起来是座椅。其他 iPhone 也能用，但没有严格测试。\n- 板块和列表：左右滑动切换板块，长按板块来管理；离开一阵再回来，列表自己更新到最新。\n- 帖子和回复：回复、引用、预览，草稿存在本机；帖子里的投票直接投，发帖和回复时也能发起投票。\n- 发帖：Coop 自己的编辑页，有格式按钮、表情、NodeImage 图片上传和预览。\n- 消息：通知和私信都在「消息」里；开着 Coop 时新消息从顶部弹出横幅，也可以打开后台查新通知。\n- 搜索：搜帖子和用户；「猜你想搜」按你看过的帖子猜，只存在本机。\n- 签到：在「我的」里签到，也可以设成每天自动签到。\n- 表情和图标：一套 Coop 自己画的表情；App 图标和界面图标都有几种可换。\n- coop:// 链接：把官网地址开头的 https 换成 coop，直接在 Coop 里打开。\n- 检查更新：有新版本时提醒你。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 918cb7e。"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-11T12:33:04Z",
+      "versionDescription": "Coop 的第一个公开版本。现在是 alpha：主要功能都能用，但还在测试，可能会遇到问题。以后每个版本只写这一版改了什么。\n\n- 特别为 iPhone Duo 适配：内屏左边列表、右边帖子，合上后在外屏接着看；半开横着拿是书本，竖着立起来是座椅。其他 iPhone 也能用，但没有严格测试。\n- 板块和列表：左右滑动切换板块，长按板块来管理；离开一阵再回来，列表自己更新到最新。\n- 帖子和回复：回复、引用、预览，草稿存在本机；帖子里的投票直接投，发帖和回复时也能发起投票。\n- 发帖：Coop 自己的编辑页，有格式按钮、表情、NodeImage 图片上传和预览。\n- 消息：通知和私信都在「消息」里；开着 Coop 时新消息从顶部弹出横幅，也可以打开后台查新通知。\n- 搜索：搜帖子和用户；「猜你想搜」按你看过的帖子猜，只存在本机。\n- 签到：在「我的」里签到，也可以设成每天自动签到。\n- 表情和图标：一套 Coop 自己画的表情；App 图标和界面图标都有几种可换。\n- coop:// 链接：把官网地址开头的 https 换成 coop，直接在 Coop 里打开。\n- 检查更新：有新版本时提醒你。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 918cb7e。",
+      "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.0.0/Coop-1.0.0-unsigned.ipa",
+      "size": 14656921
+    }
+  ],
+  "news": []
+}

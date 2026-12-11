@@ -1,0 +1,33 @@
+name: 功能建议 / Feature request
+description: 想要 Coop 多做点什么、改点什么 / Something you would like Coop to do or do differently
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先搜一下有没有人提过类似的建议，有的话在那里点个 👍 就行。
+        Please search existing issues first; if someone has asked already, a 👍 there is enough.
+  - type: textarea
+    id: want
+    attributes:
+      label: 想要什么 / What you would like
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 用在什么时候 / When you would use it
+      description: 现在是怎么做的、哪里不方便 / How you do it today, and what gets in the way
+  - type: textarea
+    id: refs
+    attributes:
+      label: 参考 / References
+      description: "NodeSeek 官网或别的 App 里类似的做法，截图或链接 / Something similar on the NodeSeek site or in another app, as screenshots or links"
+  - type: dropdown
+    id: device
+    attributes:
+      label: 主要用的设备 / Device you mostly use
+      options:
+        - iPhone Duo
+        - 其他 iPhone / Another iPhone

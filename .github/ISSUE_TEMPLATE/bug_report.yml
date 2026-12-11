@@ -1,0 +1,68 @@
+name: Bug 反馈 / Bug report
+description: Coop 用着出了问题 / Something in Coop went wrong
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先搜一下有没有人提过同样的问题。Issues 对所有人可见，不要贴 Cookie、密码或别人的隐私；不想公开的内容，请在 NodeSeek 私信我。
+        Please search existing issues first. Issues are public: do not paste cookies, passwords or other people's private information. For anything you would rather not post publicly, message me on NodeSeek.
+  - type: input
+    id: version
+    attributes:
+      label: Coop 版本 / Coop version
+      description: 「我的」→「关于 Coop」里的版本号 / The version shown in 我的 → 关于 Coop
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: 设备 / Device
+      options:
+        - iPhone Duo
+        - 其他 iPhone / Another iPhone
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS 版本 / iOS version
+      placeholder: "27.2"
+  - type: dropdown
+    id: posture
+    attributes:
+      label: 在哪种形态下（iPhone Duo）/ Posture (iPhone Duo)
+      options:
+        - 展开 / Unfolded
+        - 书本 / Book
+        - 座椅 / Chair
+        - 合上，用外屏 / Closed, on the outer screen
+        - 和形态无关 / Any posture
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么 / What happened
+      description: 在哪一页、看到了什么 / Which page, and what you saw
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎么出现的 / Steps to reproduce
+      placeholder: |
+        1. 打开 / Open …
+        2. 点 / Tap …
+        3. 看到 / See …
+  - type: textarea
+    id: expected
+    attributes:
+      label: 本来应该怎样 / What you expected
+  - type: textarea
+    id: files
+    attributes:
+      label: 截图或反馈文件 / Screenshots or feedback file
+      description: |
+        摇一摇手机，可以在截图上画圈，再分享截图和反馈文件。反馈文件里有你的 uid、界面状态、最近的操作和诊断日志，不含 Cookie 和密码；贴在这里会公开，介意的话请私信我。
+        Shake the phone to mark up a screenshot and share it with a feedback file. The file holds your uid, the screen state, recent actions and diagnostic logs, but no cookies or passwords. Anything attached here is public; message me instead if you mind.
