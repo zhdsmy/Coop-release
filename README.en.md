@@ -6,7 +6,7 @@ An unofficial [NodeSeek](https://www.nodeseek.com) client for iPhone, specially 
 
 ![Unfolded: the list on the left, the thread on the right](images/duo-flat.png)
 
-> This is 1.0.0 alpha: the main features work, but it is still being tested and you may run into problems.
+> This is an alpha: the main features work, but it is still being tested and you may run into problems.
 
 This repository holds release files only. The source code is not public.
 
