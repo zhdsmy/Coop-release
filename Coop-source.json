@@ -20,20 +20,20 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.1.1",
-          "buildVersion": "8",
-          "date": "2026-12-12T05:15:31Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.1/Coop-1.1.1-unsigned.ipa",
-          "size": 14719838,
+          "version": "1.1.2",
+          "buildVersion": "9",
+          "date": "2026-12-12T05:53:01Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.2/Coop-1.1.2-unsigned.ipa",
+          "size": 14718490,
           "minOSVersion": "27.0",
-          "localizedDescription": "### 新增\n\n- 小尾巴放进编辑框：打开「小尾巴」后，写新帖和回复时编辑框里先放好这一行，正文写在它上面；不想要的那一次，在编辑框里删掉就行。私信和编辑不加。\n\n### 修复\n\n- 前面有中文时，点格式按钮后光标留在原处，不再跳到正文末尾。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 9cc7a53。"
+          "localizedDescription": "### 修复\n\n- 在其他 iPhone 上，打开帖子或私信再返回后，首页的板块和「消息」里的「通知」「私信」马上点得动，不用先切一次 Tab。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 2db9b9e。"
         }
       ],
-      "version": "1.1.1",
-      "versionDate": "2026-12-12T05:15:31Z",
-      "versionDescription": "### 新增\n\n- 小尾巴放进编辑框：打开「小尾巴」后，写新帖和回复时编辑框里先放好这一行，正文写在它上面；不想要的那一次，在编辑框里删掉就行。私信和编辑不加。\n\n### 修复\n\n- 前面有中文时，点格式按钮后光标留在原处，不再跳到正文末尾。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 9cc7a53。",
-      "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.1/Coop-1.1.1-unsigned.ipa",
-      "size": 14719838
+      "version": "1.1.2",
+      "versionDate": "2026-12-12T05:53:01Z",
+      "versionDescription": "### 修复\n\n- 在其他 iPhone 上，打开帖子或私信再返回后，首页的板块和「消息」里的「通知」「私信」马上点得动，不用先切一次 Tab。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 2db9b9e。",
+      "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.2/Coop-1.1.2-unsigned.ipa",
+      "size": 14718490
     }
   ],
   "news": []
