@@ -20,20 +20,20 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.1.7",
-          "buildVersion": "15",
-          "date": "2026-12-12T10:24:33Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.7/Coop-1.1.7-unsigned.ipa",
-          "size": 14769751,
+          "version": "1.1.8",
+          "buildVersion": "21",
+          "date": "2026-12-12T14:01:07Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.8/Coop-1.1.8-unsigned.ipa",
+          "size": 15081648,
           "minOSVersion": "27.0",
-          "localizedDescription": "### 修复\n\n- 导入字体：在「文件」里选好字体点「打开」后，「已导入」里先显示「正在导入…」，没导入成功时弹出原因；导入在后台进行，不再卡住界面；还在 iCloud 里的字体文件先下载再导入。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 096018d。"
+          "localizedDescription": "### 新增\n\n- 「设置」里每一项前面加了图标，点进去的「实验性」「NodeImage」里也有，跟着「图标风格」换；设置项按用途重新分了组，比如「我的签名」「小尾巴」和 NodeImage 都在「发帖和回复」里。\n- 「字体」从「外观」挪到了「设置」→「实验性」：它还在测试中，遇到显示不对请摇一摇反馈；这个功能以后可能改动，也可能随时去掉。\n- 「字体」里可以把帖子的标题、正文、回复和私信调小三档或调大两档，在系统字号上加减；页面顶上的帖子预览跟着字体和字号马上变。\n\n### 修复\n\n- 导入字体：在「文件」里选好字体点「打开」后，字体导入进来，不再没有反应。\n- 等宽字体：「等宽字体」里只列出英文字母和数字等宽的字体，霞鹜文楷这类字体不再出现在这里；「阅读字体」里也不再列出等宽字体。\n- 导入同名的字体：导入的字体和已导入的同名时（比如同一款字体的单个粗细和可变字体），写明要先删掉原来的，不再说它不是 iOS 能用的字体。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 7f31f24。"
         }
       ],
-      "version": "1.1.7",
-      "versionDate": "2026-12-12T10:24:33Z",
-      "versionDescription": "### 修复\n\n- 导入字体：在「文件」里选好字体点「打开」后，「已导入」里先显示「正在导入…」，没导入成功时弹出原因；导入在后台进行，不再卡住界面；还在 iCloud 里的字体文件先下载再导入。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 096018d。",
-      "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.7/Coop-1.1.7-unsigned.ipa",
-      "size": 14769751
+      "version": "1.1.8",
+      "versionDate": "2026-12-12T14:01:07Z",
+      "versionDescription": "### 新增\n\n- 「设置」里每一项前面加了图标，点进去的「实验性」「NodeImage」里也有，跟着「图标风格」换；设置项按用途重新分了组，比如「我的签名」「小尾巴」和 NodeImage 都在「发帖和回复」里。\n- 「字体」从「外观」挪到了「设置」→「实验性」：它还在测试中，遇到显示不对请摇一摇反馈；这个功能以后可能改动，也可能随时去掉。\n- 「字体」里可以把帖子的标题、正文、回复和私信调小三档或调大两档，在系统字号上加减；页面顶上的帖子预览跟着字体和字号马上变。\n\n### 修复\n\n- 导入字体：在「文件」里选好字体点「打开」后，字体导入进来，不再没有反应。\n- 等宽字体：「等宽字体」里只列出英文字母和数字等宽的字体，霞鹜文楷这类字体不再出现在这里；「阅读字体」里也不再列出等宽字体。\n- 导入同名的字体：导入的字体和已导入的同名时（比如同一款字体的单个粗细和可变字体），写明要先删掉原来的，不再说它不是 iOS 能用的字体。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 7f31f24。",
+      "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.8/Coop-1.1.8-unsigned.ipa",
+      "size": 15081648
     }
   ],
   "news": []
