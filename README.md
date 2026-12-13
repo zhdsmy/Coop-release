@@ -2,46 +2,46 @@
 
 简体中文 | [English](README.en.md)
 
-非官方的 [NodeSeek](https://www.nodeseek.com) iPhone 客户端，特别为 iPhone Duo（折叠屏）适配。其他 iPhone 也能用，但没有严格测试。与 NodeSeek 官方无关。
+非官方的 [NodeSeek](https://www.nodeseek.com) iPhone 客户端，直板 iPhone 和 iPhone Duo（折叠屏）都适配。免费，不含遥测，与 NodeSeek 官方无关。
 
-![展开：内屏左边列表、右边帖子](images/duo-flat.png)
+**iOS 27 · alpha · 需自签**：[下载 IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [安装](#安装) · [漫画说明书](comics/01/README.md) · [更新记录](https://github.com/zhdsmy/Coop-release/releases) · [反馈](#反馈)
 
-> 现在是 alpha 版：主要功能都能用，但还在测试，可能会遇到问题。
+![Coop：直板 iPhone 和 iPhone Duo](images/launch/hero.png)
 
-这个仓库只放发布文件，源代码不公开。
+## 安装
 
-## 功能
+需要 iOS 27。还没有 TestFlight，要用你自己的证书签名后安装。
 
-- **特别为 iPhone Duo 适配**：内屏左边列表、右边帖子，合上后在外屏接着看；半开横着拿是书本，列表和帖子各占一半；竖着立起来是座椅，帖子在上、列表在下。
-- **板块和列表**：在列表上左右滑动切换板块，长按板块来管理；离开一阵再回来，列表自己更新到最新。
-- **帖子和回复**：回复、引用某一楼、发出去之前先预览，写了一半的草稿存在本机；帖子里的投票可以直接投，发帖和回复时也能发起投票。
-- **发帖**：Coop 自己的编辑页，有格式按钮、表情、NodeImage 图片上传和预览。
-- **消息**：通知和私信都在「消息」里，点开停在那一楼；开着 Coop 时，新消息从顶部弹出横幅，也可以打开后台查新通知。
-- **搜索**：搜帖子和用户；「猜你想搜」按你看过的帖子猜你想搜什么，只存在本机。
-- **签到**：在「我的」里签到，也可以设成每天自动签到。
-- **表情和图标**：一套 Coop 自己画的表情，不少会动；App 图标有简约、字符、漫画三组，界面图标有五种风格。
-- **coop:// 链接**：把官网地址开头的 `https` 换成 `coop`，在 Safari、备忘录或快捷指令里打开，直接进 Coop。
-- **检查更新**：有新版本时提醒你。
+- **用签名工具订阅**：在 LCSign、SideStore 等支持 AltStore 源的工具里添加下面这个源，选 Coop 安装，以后在工具里更新。
 
-## 截图
+  ```
+  https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-source.json
+  ```
 
-<p>
-<img src="images/duo-book.png" width="49%" alt="书本：半开横着拿，列表和帖子各占一半">
-<img src="images/duo-chair.png" width="49%" alt="座椅：半开竖着立起来，帖子在上、列表在下">
-</p>
+- **手动安装**：从[最新的 Release](https://github.com/zhdsmy/Coop-release/releases/latest) 下载 `.ipa`，签名后安装。
 
-左边是书本：半开横着拿，列表和帖子各占一半。右边是座椅：半开竖着立起来，帖子在上、列表在下。
+从 1.1.8 或更早的版本升级前，先把没发出去的草稿另存一份：1.1.9 起草稿按账号保存，旧草稿还在本机，但不会自动填回编辑器。
 
-<p>
-<img src="images/duo-closed.png" width="49%" alt="合上：在外屏接着看列表和帖子">
-<img src="images/secret.png" width="49%" alt="一个问号和一只探头的小鸡">
-</p>
+这个仓库只放安装包、订阅源和说明，源代码不公开。
 
-左边是合上：在外屏接着看列表和帖子。右边嘛，还藏了点别的，留给你自己发现。
+## 能做什么
 
-### 各页
+- **看帖**：左右滑切板块，长按板块来管理；600 楼一键到底；点楼层引用就地预览，顺着往回看；边读边调字号和行距。
+- **写**：回复、引用和发帖都能先预览，有格式按钮、表情和 NodeImage 传图；写一半的草稿按账号存在本机；帖子里的投票直接投。
+- **消息和签到**：通知和私信都在「消息」里，点开停在那一楼；可以每天自动签到。
 
-合上后在外屏上截的。
+另外还有自己导入的字体、几套 App 图标和界面图标、`coop://` 链接和检查更新。
+
+## 直板 iPhone
+
+![直板 iPhone：左右滑切板块、600 楼一键到底、写一半的回复下次接着写](images/launch/phone.png)
+
+## iPhone Duo（折叠屏）
+
+![iPhone Duo：书本、座椅、合上](images/launch/duo.png)
+
+<details>
+<summary>更多截图：合上后的外屏</summary>
 
 <table>
 <tr><td align="center" width="33%"><img src="images/features/list.png" alt="首页：左右滑动切换板块，长按板块来管理"><br><sub>首页：左右滑动切换板块，长按板块来管理</sub></td><td align="center" width="33%"><img src="images/features/thread.png" alt="帖子：表格、代码块和投票"><br><sub>帖子：表格、代码块和投票</sub></td><td align="center" width="33%"><img src="images/features/reply.png" alt="回复：引用某一楼，发之前先预览"><br><sub>回复：引用某一楼，发之前先预览</sub></td></tr>
@@ -49,24 +49,40 @@
 <tr><td align="center" width="33%"><img src="images/features/me.png" alt="我的：签到、鸡腿和自己的主题、回复"><br><sub>我的：签到、鸡腿和自己的主题、回复</sub></td><td align="center" width="33%"><img src="images/features/icons.png" alt="App 图标：几组可换"><br><sub>App 图标：几组可换</sub></td><td align="center" width="33%"><img src="images/features/privacy.png" alt="联网：不含遥测，只发这几类请求"><br><sub>联网：不含遥测，只发这几类请求</sub></td></tr>
 </table>
 
-截图里的名字、头像和帖子都是演示数据。机身图片来自 Apple 的 [Apple Design Resources](https://developer.apple.com/design/resources/)，按 Apple 的许可只用来展示 Coop 的界面，请勿提取或另作他用。
+</details>
 
-## 安装
+<img src="images/secret.png" width="49%" alt="一个问号和一只探头的小鸡">
 
-需要 iOS 27。每个 [Release](https://github.com/zhdsmy/Coop-release/releases) 都附带未签名的 IPA，用你自己的证书签名后安装。
+还藏了点别的，留给你自己发现。
 
-在 LCSign、SideStore 等支持 AltStore 源的工具里添加下面这个源，就能收到更新：
+截图里的名字、头像和帖子都是演示数据。直板 iPhone 在模拟器上完整走查过，真机没有逐款测试。机身图片来自 Apple 的 [Apple Design Resources](https://developer.apple.com/design/resources/)，按 Apple 的许可只用来展示 Coop 的界面，请勿提取或另作他用。
 
-```
-https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-source.json
-```
+## 漫画
+
+《机舍使用说明书》，每期六张图讲几个用法：
+
+- [第 01 期「第 18 只小鸡」](comics/01/README.md)
 
 ## 隐私
 
 - 登录在 NodeSeek 官网的登录页里完成，Coop 不读取、也不保存你的密码。
-- 浏览记录、草稿和「猜你想搜」用到的词都只存在本机。
-- 没有接入第三方统计或崩溃收集 SDK。崩溃记录由 iOS 交给 Coop，只存在本机；摇一摇反馈只生成文件，发不发、发给谁由你决定。
-- Coop 只连接 NodeSeek、帖子里图片所在的网站、你上传图片时用的 NodeImage，以及检查更新时的 GitHub。
+- 没有接入第三方统计或崩溃收集 SDK。
+- Coop 只发这 6 类请求（App 里「关于 Coop」→「联网」有同样的清单）：
+  - NodeSeek 官网：页面、接口和头像。
+  - 帖子里的图片：从图片所在的网站加载，不带登录信息。
+  - NodeImage：只在你连接它、上传图片时。
+  - 后台查新通知：默认关；打开后手机直接问官网，不经过别的服务器。
+  - 检查更新：读 GitHub 上公开的发布源，不带账号信息，可以关掉。
+  - 在网页中打开：官网页面自己加载的内容。
+- 浏览记录、草稿和「猜你想搜」用到的词都只存在本机。崩溃记录由 iOS 交给 Coop，也只存在本机；摇一摇反馈只生成文件，发不发、发给谁由你决定。
+
+## 反馈
+
+- 在 NodeSeek 的[发布帖](https://www.nodeseek.com/post-1122858-1)回帖，或者站内私信我。
+- [GitHub Issues](https://github.com/zhdsmy/Coop-release/issues)：Issues 是公开的，别贴 Cookie 和密码。
+- 给 Coop 反馈过问题或提过建议的，都是「永久体验官」：反馈优先回复，新功能先请你试。
+
+觉得好用就点颗 ⭐。超过 **100 Stars** 就发 TestFlight 版，也会争取上架 App Store。
 
 ## 许可
 
