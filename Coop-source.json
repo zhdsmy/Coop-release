@@ -2,7 +2,7 @@
   "name": "Coop 🐤舍",
   "identifier": "io.github.zhdsmy.coop.source",
   "subtitle": "非官方 NodeSeek iPhone 客户端",
-  "description": "Coop 是非官方的 NodeSeek iPhone 客户端，特别为 iPhone Duo（折叠屏）适配；其他 iPhone 也能用，但没有严格测试。与 NodeSeek 官方无关。这里的 IPA 都没有签名，在 LCSign 等工具里用自己的证书签名后安装，需要 iOS 27。",
+  "description": "Coop 是非官方的 NodeSeek iPhone 客户端，直板 iPhone 和 iPhone Duo（折叠屏）都适配，免费、不含遥测。直板 iPhone 在模拟器上完整走查过，真机没有逐款测试。与 NodeSeek 官方无关。这里的 IPA 都没有签名，在 LCSign 等工具里用自己的证书签名后安装，需要 iOS 27。",
   "iconURL": "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-icon.png?v=1a01ae25",
   "sourceicon": "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-icon.png?v=1a01ae25",
   "tintColor": "#E88B2E",
@@ -14,26 +14,26 @@
       "bundleIdentifier": "io.github.zhdsmy.coop",
       "developerName": "zhdsmy",
       "subtitle": "非官方 NodeSeek iPhone 客户端",
-      "localizedDescription": "非官方 NodeSeek iPhone 客户端，特别为 iPhone Duo 适配；其他 iPhone 也能用，但没有严格测试。与 NodeSeek 官方无关。",
+      "localizedDescription": "非官方 NodeSeek iPhone 客户端，直板 iPhone 和 iPhone Duo（折叠屏）都适配，免费、不含遥测。直板 iPhone 在模拟器上完整走查过，真机没有逐款测试。与 NodeSeek 官方无关。",
       "iconURL": "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-icon.png?v=1a01ae25",
       "tintColor": "#E88B2E",
       "category": "social",
       "versions": [
         {
-          "version": "1.1.10",
-          "buildVersion": "40",
-          "date": "2026-12-13T10:54:14Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.10/Coop-1.1.10-unsigned.ipa",
-          "size": 17019276,
+          "version": "1.1.11",
+          "buildVersion": "46",
+          "date": "2026-12-13T17:07:38Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.11/Coop-1.1.11-unsigned.ipa",
+          "size": 17162338,
           "minOSVersion": "27.0",
-          "localizedDescription": "### 修复\n\n- 横滑切换板块：在首页左右滑动时，帖子标题不再忽长忽短，下面的帖子也不会跟着上下跳。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 562530e8fb553cb5c86d3beb438e17ca373a6e98。"
+          "localizedDescription": "### 新增\n\n- 回到顶部和刷新：轻点右下角按钮或顶栏的「首页」「消息」回到顶部，再点刷新当前列表。可在「设置 → 列表操作」分别关闭。搜索结果和「我的 → 收藏」只提供回顶按钮。\n- 私信发图和 Markdown：点左侧的图片按钮选图，上传时可随时停止。点右侧的双箭头展开编辑器，写 Markdown、插入表情或预览。图片上传到 NodeImage，拿到链接的人都能查看。每个账号首次选图时会提醒。往上翻后能一键回到最新消息。\n- 帖子按钮有了文字：「回帖」「顶部」「底部」和编辑工具默认显示文字。可在「设置 → 外观」关闭。帖子里的「引用」「回复」始终显示文字。\n- 显示模式：在「设置 → 外观」选择浅色或深色，也可以继续跟随系统。\n- 按名字找表情：表情下方有了中文名。输入「点赞」就能搜遍四组表情，也可以搜「小黄鸡 点赞」或表情代码。\n\n### 修复\n\n- 字体设置统一放在「外观」：到「设置 → 外观 → 字体与字号」调节字号和行距，也可以在这里导入字体。「实验性」页面不再重复显示字体入口。\n- 横滑时标题保持原来的换行：切换板块时，当前列表和两侧列表都按所在栏的宽度排版。修复了 Duo 展开后标题仍会忽长忽短的问题。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 db845b15889c3d616a22a2ee4c42fdb7dbcec46e。"
         }
       ],
-      "version": "1.1.10",
-      "versionDate": "2026-12-13T10:54:14Z",
-      "versionDescription": "### 修复\n\n- 横滑切换板块：在首页左右滑动时，帖子标题不再忽长忽短，下面的帖子也不会跟着上下跳。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 562530e8fb553cb5c86d3beb438e17ca373a6e98。",
-      "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.10/Coop-1.1.10-unsigned.ipa",
-      "size": 17019276
+      "version": "1.1.11",
+      "versionDate": "2026-12-13T17:07:38Z",
+      "versionDescription": "### 新增\n\n- 回到顶部和刷新：轻点右下角按钮或顶栏的「首页」「消息」回到顶部，再点刷新当前列表。可在「设置 → 列表操作」分别关闭。搜索结果和「我的 → 收藏」只提供回顶按钮。\n- 私信发图和 Markdown：点左侧的图片按钮选图，上传时可随时停止。点右侧的双箭头展开编辑器，写 Markdown、插入表情或预览。图片上传到 NodeImage，拿到链接的人都能查看。每个账号首次选图时会提醒。往上翻后能一键回到最新消息。\n- 帖子按钮有了文字：「回帖」「顶部」「底部」和编辑工具默认显示文字。可在「设置 → 外观」关闭。帖子里的「引用」「回复」始终显示文字。\n- 显示模式：在「设置 → 外观」选择浅色或深色，也可以继续跟随系统。\n- 按名字找表情：表情下方有了中文名。输入「点赞」就能搜遍四组表情，也可以搜「小黄鸡 点赞」或表情代码。\n\n### 修复\n\n- 字体设置统一放在「外观」：到「设置 → 外观 → 字体与字号」调节字号和行距，也可以在这里导入字体。「实验性」页面不再重复显示字体入口。\n- 横滑时标题保持原来的换行：切换板块时，当前列表和两侧列表都按所在栏的宽度排版。修复了 Duo 展开后标题仍会忽长忽短的问题。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 db845b15889c3d616a22a2ee4c42fdb7dbcec46e。",
+      "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.11/Coop-1.1.11-unsigned.ipa",
+      "size": 17162338
     }
   ],
   "news": []
