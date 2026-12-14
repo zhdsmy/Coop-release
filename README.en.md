@@ -4,7 +4,7 @@
 
 An unofficial [NodeSeek](https://www.nodeseek.com) client for iPhone, made for both regular iPhones and the iPhone Duo foldable. Free, no telemetry, not affiliated with NodeSeek. The app is in Simplified Chinese for now.
 
-**iOS 27 · alpha · sign it yourself**: [Download the IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [Install](#install) · [Comics (in Chinese)](comics/01/README.md) · [Release notes](https://github.com/zhdsmy/Coop-release/releases) · [Feedback](#feedback)
+**iOS 27 · alpha · sign it yourself**: [Download the IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [Install](#install) · [Comics (in Chinese)](comics/02/README.md) · [Release notes](https://github.com/zhdsmy/Coop-release/releases) · [Feedback](#feedback)
 
 ![Coop on a regular iPhone and on the iPhone Duo](images/launch/en/hero.png)
 
@@ -62,6 +62,7 @@ Names, avatars and posts in the screenshots are demo data. Coop has been walked 
 《机舍使用说明书》(The Coop Manual), six pictures an issue, in Chinese:
 
 - [No. 01 — The 18th Chick](comics/01/README.md)
+- [No. 02 — Weren't We Done Buying?](comics/02/README.md)
 
 ## Privacy
 
