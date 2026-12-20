@@ -4,7 +4,7 @@
 
 非官方的 [NodeSeek](https://www.nodeseek.com) iPhone 客户端，直板 iPhone 和 iPhone Duo（折叠屏）都适配。免费，不含遥测，与 NodeSeek 官方无关。
 
-**iOS 27 · alpha · 需自签**：[下载 IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [安装](#安装) · [漫画说明书](comics/02/README.md) · [更新记录](https://github.com/zhdsmy/Coop-release/releases) · [反馈](#反馈)
+**iOS 27 · alpha · 需自签**：[下载 IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [安装](#安装) · [漫画 · 第三期](comics/03/README.md) · [更新记录](https://github.com/zhdsmy/Coop-release/releases) · [反馈](#反馈)
 
 ![Coop：直板 iPhone 和 iPhone Duo](images/launch/hero.png)
 
@@ -59,10 +59,13 @@
 
 ## 漫画
 
-《机舍使用说明书》，每期六张图讲几个用法：
+**《我和传家宝的故事》**
 
-- [第 01 期「第 18 只小鸡」](comics/01/README.md)
-- [第 02 期「说好的不买了呢？」](comics/02/README.md)
+一台年付 99 元的东京小鸡，我花 37.43 元收了。几个月后，有人愿意在余值上再加 297 元。换你，出吗？
+
+- [第 01 期《再刷一页》](comics/01/README.md)
+- [第 02 期《老哥，你是真有眼光》](comics/02/README.md)
+- [第 03 期《我猜中了涨价，没猜中下半场》](comics/03/README.md)
 
 ## 隐私
 

@@ -4,7 +4,7 @@
 
 An unofficial [NodeSeek](https://www.nodeseek.com) client for iPhone, made for both regular iPhones and the iPhone Duo foldable. Free, no telemetry, not affiliated with NodeSeek. The app is in Simplified Chinese for now.
 
-**iOS 27 · alpha · sign it yourself**: [Download the IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [Install](#install) · [Comics (in Chinese)](comics/02/README.md) · [Release notes](https://github.com/zhdsmy/Coop-release/releases) · [Feedback](#feedback)
+**iOS 27 · alpha · sign it yourself**: [Download the IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [Install](#install) · [Comic · No. 03 (in Chinese)](comics/03/README.md) · [Release notes](https://github.com/zhdsmy/Coop-release/releases) · [Feedback](#feedback)
 
 ![Coop on a regular iPhone and on the iPhone Duo](images/launch/en/hero.png)
 
@@ -59,10 +59,13 @@ Names, avatars and posts in the screenshots are demo data. Coop has been walked 
 
 ## Comics
 
-《机舍使用说明书》(The Coop Manual), six pictures an issue, in Chinese:
+**My “Heirloom” VPS** · A comic series in Chinese
 
-- [No. 01 — The 18th Chick](comics/01/README.md)
-- [No. 02 — Weren't We Done Buying?](comics/02/README.md)
+I paid ¥37.43 for the time left on a Tokyo VPS that cost ¥99 a year. A few months later someone offered ¥297 on top of its remaining value. Would you sell?
+
+- [No. 01 — Just One More Page](comics/01/README.md)
+- [No. 02 — You Called It](comics/02/README.md)
+- [No. 03 — What Came After the Price Hike](comics/03/README.md)
 
 ## Privacy
 
