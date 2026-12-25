@@ -4,7 +4,7 @@
 
 非官方的 [NodeSeek](https://www.nodeseek.com) iPhone 客户端，直板 iPhone 和 iPhone Duo（折叠屏）都适配。免费，不含遥测，与 NodeSeek 官方无关。
 
-**iOS 27 · alpha · 需自签**：[下载 IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [安装](#安装) · [漫画 · 第三期](comics/03/README.md) · [更新记录](https://github.com/zhdsmy/Coop-release/releases) · [反馈](#反馈)
+**iOS 27 · alpha · 需自签**：[下载 IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [安装](#安装) · [漫画 · 第四期](comics/04/README.md) · [更新记录](https://github.com/zhdsmy/Coop-release/releases) · [反馈](#反馈)
 
 ![Coop：直板 iPhone 和 iPhone Duo](images/launch/hero.png)
 
@@ -29,6 +29,7 @@
 - **看帖**：左右滑切板块，长按板块来管理；600 楼一键到底；点楼层引用就地预览，顺着往回看；边读边调字号和行距。
 - **写**：回复、引用和发帖都能先预览，有格式按钮、表情和 NodeImage 传图；写一半的草稿按账号存在本机；帖子里的投票直接投。
 - **消息和签到**：通知和私信都在「消息」里，点开停在那一楼；可以每天自动签到。
+- **AI（可选，默认关）**：填自己的 DeepSeek 或兼容服务的 API Key，点小鸡总结帖子、追问、算剩余价值和溢价、看测评图，也能问私信。回答标出楼号，点一下到原楼。AI 会出错，付款前自己核对。
 
 另外还有自己导入的字体、几套 App 图标和界面图标、`coop://` 链接和检查更新。
 
@@ -66,18 +67,25 @@
 - [第 01 期《再刷一页》](comics/01/README.md)
 - [第 02 期《老哥，你是真有眼光》](comics/02/README.md)
 - [第 03 期《我猜中了涨价，没猜中下半场》](comics/03/README.md)
+- [第 04 期《临睡前，再看一眼》](comics/04/README.md)
 
 ## 隐私
 
 - 登录在 NodeSeek 官网的登录页里完成，Coop 不读取、也不保存你的密码。
 - 没有接入第三方统计或崩溃收集 SDK。
-- Coop 只发这 6 类请求（App 里「关于 Coop」→「联网」有同样的清单）：
+- Coop 只发这 11 类请求（App 里「关于 Coop」→「联网」有同样的清单）：
   - NodeSeek 官网：页面、接口和头像。
   - 帖子里的图片：从图片所在的网站加载，不带登录信息。
   - NodeImage：只在你连接它、上传图片时。
+  - AI：默认关。打开后，点小鸡会把当前帖子或私信里已加载的内容发给你自己填的服务商。AI 需要时还会发送帖内图片（缩小后的图，不发地址）。追问可带之前的问答、偏好、记忆和补充资料。服务商可能保留数据并收费。不带论坛登录信息。
+  - AI 查帖：核对别的帖子或同款时，用你的登录状态在 NodeSeek 搜索和读取。搜索词只有厂商、型号或公开的关键词，不带私信和记忆。
+  - 参考汇率：打开 AI 后，折算外币时匿名读取 Frankfurter 的每日牌价，或你填的接口，不发送帖子和金额，可以关掉。
+  - 测评报告：打开「在 App 内查看测评」后，点了链接才从 NodeQuality 或 TcpQuality 加载，不带登录信息。
+  - 下载字体：点了下载才发。苹果字体由系统提供，其他从 GitHub、jsDelivr 或 unpkg 下载。
   - 后台查新通知：默认关；打开后手机直接问官网，不经过别的服务器。
   - 检查更新：读 GitHub 上公开的发布源，不带账号信息，可以关掉。
   - 在网页中打开：官网页面自己加载的内容。
+- AI 的 API Key 存在本机钥匙串，只发给你填的地址。AI 对话记录只存在本机，默认留 7 天，可以关掉或清空。
 - 浏览记录、草稿和「猜你想搜」用到的词都只存在本机。崩溃记录由 iOS 交给 Coop，也只存在本机；摇一摇反馈只生成文件，发不发、发给谁由你决定。
 
 ## 反馈

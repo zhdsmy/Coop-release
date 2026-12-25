@@ -32,4 +32,4 @@
 
 *漫画里的帖子、交易和测评数据都是虚构的。为了方便阅读，手机里的字放大了。图中 22 Stars 记录于 2026 年 12 月 20 日。*
 
-[上一期](../02/README.md) · [在 NodeSeek 讨论](https://www.nodeseek.com/post-1145373-1) · [返回 Coop 主页](../../README.md) · [安装说明](../../README.md#安装) · [下载最新版](https://github.com/zhdsmy/Coop-release/releases/latest)
+[上一期](../02/README.md) · [下一期](../04/README.md) · [在 NodeSeek 讨论](https://www.nodeseek.com/post-1145373-1) · [返回 Coop 主页](../../README.md) · [安装说明](../../README.md#安装) · [下载最新版](https://github.com/zhdsmy/Coop-release/releases/latest)

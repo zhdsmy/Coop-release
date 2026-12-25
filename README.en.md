@@ -4,7 +4,7 @@
 
 An unofficial [NodeSeek](https://www.nodeseek.com) client for iPhone, made for both regular iPhones and the iPhone Duo foldable. Free, no telemetry, not affiliated with NodeSeek. The app is in Simplified Chinese for now.
 
-**iOS 27 · alpha · sign it yourself**: [Download the IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [Install](#install) · [Comic · No. 03 (in Chinese)](comics/03/README.md) · [Release notes](https://github.com/zhdsmy/Coop-release/releases) · [Feedback](#feedback)
+**iOS 27 · alpha · sign it yourself**: [Download the IPA](https://github.com/zhdsmy/Coop-release/releases/latest) · [Install](#install) · [Comic · No. 04 (in Chinese)](comics/04/README.md) · [Release notes](https://github.com/zhdsmy/Coop-release/releases) · [Feedback](#feedback)
 
 ![Coop on a regular iPhone and on the iPhone Duo](images/launch/en/hero.png)
 
@@ -29,6 +29,7 @@ This repository holds only the releases, the update source and these notes. The 
 - **Reading**: swipe to switch boards and long-press one to manage them; jump to the last of 600 replies in one tap; tap a floor reference to preview it in place and keep following the quotes back; adjust text size and line spacing as you read.
 - **Writing**: preview replies, quotes and new posts before sending, with formatting buttons, stickers and image upload through NodeImage; half-written drafts are kept on the device per account; vote in polls right inside threads.
 - **Messages and check-in**: notifications and private messages are together under 消息 (Messages) and open at the floor they're about; Coop can check in for you once a day.
+- **AI (optional, off by default)**: add your own API key for DeepSeek or a compatible service, then tap the chick to sum up a thread, ask follow-ups, work out remaining value and premium, or read test screenshots. It also works on private messages. Answers cite floors, and a tap takes you there. AI makes mistakes, so check before you pay.
 
 There are also your own imported fonts, several sets of app icons and interface icons, `coop://` links and an update check.
 
@@ -66,18 +67,25 @@ I paid ¥37.43 for the time left on a Tokyo VPS that cost ¥99 a year. A few mon
 - [No. 01 — Just One More Page](comics/01/README.md)
 - [No. 02 — You Called It](comics/02/README.md)
 - [No. 03 — What Came After the Price Hike](comics/03/README.md)
+- [No. 04 — One Last Look Before Sleep](comics/04/README.md)
 
 ## Privacy
 
 - You sign in on NodeSeek's own sign-in page. Coop never reads or stores your password.
 - There is no third-party analytics or crash-reporting SDK.
-- Coop sends only these 6 kinds of requests (the same list is in the app under 关于 Coop → 联网):
+- Coop sends only these 11 kinds of requests (the same list is in the app under 关于 Coop → 联网):
   - NodeSeek: pages, the API and avatars.
   - Pictures in threads: loaded from wherever they are hosted, without your sign-in.
   - NodeImage: only after you connect it, when you upload a picture.
+  - AI: off by default. Once on, tapping the chick sends what is loaded of the current thread or private conversation to the provider you entered. When the AI needs them, pictures in the thread are sent too, scaled down and without their addresses. Follow-ups can include earlier answers, your preferences, saved notes and material you added. The provider may keep the data and charge you. Your forum sign-in is never included.
+  - AI looking up threads: to check another thread or the same product, Coop searches and reads NodeSeek with your sign-in. Search words are only vendors, models or public keywords, never private messages or saved notes.
+  - Reference exchange rates: with AI on, converting a foreign price reads Frankfurter's daily rates, or the source you entered, anonymously. No threads or amounts are sent, and it can be turned off.
+  - Test reports: with in-app reports on, a report loads from NodeQuality or TcpQuality only when you tap its link, without your sign-in.
+  - Font downloads: only when you tap download. Apple's fonts come from the system, the others from GitHub, jsDelivr or unpkg.
   - Checking for new notifications in the background: off by default; when on, the phone asks NodeSeek directly, through no other server.
   - Checking for updates: reads the public release source on GitHub, without account details; it can be turned off.
   - Pages opened in the web view: whatever NodeSeek's pages load themselves.
+- Your AI key stays in this device's keychain and is sent only to the address you entered. AI conversations stay on this device, for 7 days by default, and can be turned off or cleared.
 - Your reading history, drafts and the words behind 猜你想搜 (search suggestions) stay on your device. iOS hands crash reports to Coop and they stay on your device too; shake-to-report only makes files, and whether to send them, and to whom, is up to you.
 
 ## Feedback
