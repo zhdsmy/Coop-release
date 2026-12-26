@@ -29,7 +29,7 @@ This repository holds only the releases, the update source and these notes. The 
 - **Reading**: swipe to switch boards and long-press one to manage them; jump to the last of 600 replies in one tap; tap a floor reference to preview it in place and keep following the quotes back; adjust text size and line spacing as you read.
 - **Writing**: preview replies, quotes and new posts before sending, with formatting buttons, stickers and image upload through NodeImage; half-written drafts are kept on the device per account; vote in polls right inside threads.
 - **Messages and check-in**: notifications and private messages are together under 消息 (Messages) and open at the floor they're about; Coop can check in for you once a day.
-- **AI (optional, off by default)**: add your own API key for DeepSeek or a compatible service, then tap the chick to sum up a thread, ask follow-ups, work out remaining value and premium, or read test screenshots. It also works on private messages. Answers cite floors, and a tap takes you there. AI makes mistakes, so check before you pay.
+- **AI (optional, off by default)**. Add your own API key for DeepSeek or a compatible service. Tap the chick to summarize threads, ask follow-ups, compare first-year costs, estimate remaining value and premiums, or read test screenshots. You can also ask about private messages, choose a writing style and review notes from long conversations. AI makes mistakes, so check before you pay.
 
 There are also your own imported fonts, several sets of app icons and interface icons, `coop://` links and an update check.
 
@@ -77,15 +77,17 @@ I paid ¥37.43 for the time left on a Tokyo VPS that cost ¥99 a year. A few mon
   - NodeSeek: pages, the API and avatars.
   - Pictures in threads: loaded from wherever they are hosted, without your sign-in.
   - NodeImage: only after you connect it, when you upload a picture.
-  - AI: off by default. Once on, tapping the chick first reads replies of the current thread that are not loaded yet, newest page first and up to 5 pages, then sends what it has read to the provider you entered. For private messages, only loaded messages are sent. When the AI needs them, pictures in the thread are sent too, scaled down and without their addresses. Follow-ups can include earlier answers, your preferences, saved notes and material you added. The provider may keep the data and charge you. Your forum sign-in is never included.
-  - AI looking up threads: to check another thread or the same product, Coop searches and reads NodeSeek with your sign-in. Search words are only vendors, models or public keywords, never private messages or saved notes.
+  - **AI is off by default.** If you used AI in 1.2.x, it pauses until you opt in again. To summarize a thread, Coop reads up to five more pages of replies, newest page first, then sends the material to your chosen provider. For private messages, it sends only messages already loaded in the current chat. When needed, the provider receives scaled-down images from the thread without their URLs.
+  - **Conversations and memory.** A request can include your chosen writing style, earlier turns in the conversation and additional material. In long conversations, the provider summarizes older turns into notes. Automatic memory is on by default when you enable AI. It can save recurring needs and preferences you mention and include the memories you allow in future requests. You can review or delete them and turn memory off in AI settings. Private messages and temporary chats neither read nor write memories.
+  - **What you share.** Coop does not automatically redact personal information from the content. Avoid sending passwords, verification codes or keys. Coop does not attach your forum sign-in credentials. The provider may retain data and charge for requests.
+  - When AI looks up public threads, Coop searches and reads NodeSeek using your account. Search terms may come from your question and memories. Private messages are excluded from search terms. Coop sends selected material to the AI provider.
   - Reference exchange rates: with AI on, converting a foreign price reads Frankfurter's daily rates, or the source you entered, anonymously. No threads or amounts are sent, and it can be turned off.
   - Test reports: with in-app reports on, a report loads from NodeQuality or TcpQuality only when you tap its link, without your sign-in.
   - Font downloads: only when you tap download. Apple's fonts come from the system, the others from GitHub, jsDelivr or unpkg.
   - Checking for new notifications in the background: off by default; when on, the phone asks NodeSeek directly, through no other server.
   - Checking for updates: reads the public release source on GitHub, without account details; it can be turned off.
   - Pages opened in the web view: whatever NodeSeek's pages load themselves.
-- Your AI key stays in this device's keychain and is sent only to the address you entered. AI conversations stay on this device, for 7 days by default, and can be turned off or cleared.
+- Your AI key stays in the device keychain and goes only to the address you entered. By default, Coop keeps up to 200 turns of chat history on the device for seven days. You can disable or clear local history. Saved memories have separate controls.
 - Your reading history, drafts and the words behind 猜你想搜 (search suggestions) stay on your device. iOS hands crash reports to Coop and they stay on your device too; shake-to-report only makes files, and whether to send them, and to whom, is up to you.
 
 ## Feedback
